@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WanderLust</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+    <link href="css/rating.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+
+</head>
+<body>
+    <div id="navbar"></div>
+
+    <div class="container">
+        <div id="flash"></div>
+        <main class="auth-container">
+            <section class="auth-card" aria-labelledby="auth-title">
+                <aside class="auth-aside">
+                    <div class="auth-aside-icon" aria-hidden="true"><i class="fa-regular fa-compass"></i></div>
+                    <p class="auth-aside-kicker">YOUR NEXT STORY STARTS HERE</p>
+                    <h2>More places to go. More moments to remember.</h2>
+                    <p>Create an account to save the stays that make you want to pack your bags.</p>
+                    <div class="auth-aside-note"><i class="fa-solid fa-sparkles" aria-hidden="true"></i> Discover a little more of the world.</div>
+                </aside>
+                <div class="auth-content">
+                    <p class="auth-eyebrow">JOIN WANDERLUST</p>
+                    <h1 id="auth-title">Create your account</h1>
+                    <p class="auth-intro">It only takes a moment to get started.</p>
+                    <form id="signup-form" class="needs-validation auth-form" novalidate>
+                        <div class="mb-3">
+                            <label for="username" class="form-label">Username</label>
+                            <input name="username" id="username" type="text" class="form-control" autocomplete="username" placeholder="Choose a username" required>
+                            <div class="invalid-feedback">Choose a username to continue.</div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email</label>
+                            <input name="email" id="email" type="email" class="form-control" autocomplete="email" placeholder="you@example.com" required>
+                            <div class="invalid-feedback">Enter a valid email address.</div>
+                        </div>
+                        <div class="mb-4">
+                            <label for="password" class="form-label">Password</label>
+                            <div class="input-group auth-password-group">
+                                <input name="password" id="password" type="password" class="form-control" autocomplete="new-password" placeholder="Create a password" required>
+                                <button class="btn password-toggle" type="button" data-toggle-password aria-controls="password" aria-label="Show password" aria-pressed="false" title="Show password">
+                                    <i class="fa-regular fa-eye" aria-hidden="true"></i>
+                                </button>
+                                <div class="invalid-feedback">Create a password to continue.</div>
+                            </div>
+                        </div>
+                        <button class="btn auth-submit" type="submit">Create account <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+                    </form>
+                    <p class="auth-switch">Already have an account? <a href="login.html">Log in</a></p>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="js/config.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/store.js"></script>
+    <script src="js/layout.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/auth.js"></script>
+</body>
+</html>
