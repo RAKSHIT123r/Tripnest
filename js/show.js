@@ -56,7 +56,7 @@
         </article>`).join("")}
     </div>` : `<p class="review-empty">No reviews yet.</p>`;
 
-  document.title = `${listing.title} | WanderLust`;
+  document.title = `${listing.title} | Tripnest`;
   document.getElementById("show-root").innerHTML = `
     <div class="col-12 detail-header">
       <div class="detail-topline">
@@ -80,7 +80,7 @@
       </div>
       <section class="detail-host">
         <div class="host-avatar" aria-hidden="true">${esc(hostInitial)}</div>
-        <div><h2>Hosted by ${esc(hostName)}</h2><p>WanderLust host</p></div>
+        <div><h2>Hosted by ${esc(hostName)}</h2><p>Tripnest host</p></div>
       </section>
       <p class="detail-description">${esc(listing.description)}</p>
 

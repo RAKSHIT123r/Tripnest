@@ -23,7 +23,7 @@
     const f = new FormData(signup);
     try {
       const user = await Store.signup(f.get("username").trim(), f.get("email").trim(), f.get("password"));
-      Store.redirect("index.html", "success", `Welcome to Wanderlust, ${user.username}!`);
+      Store.redirect("index.html", "success", `Welcome to Tripnest, ${user.username}!`);
     } catch (err) {
       Store.redirect("signup.html", "error", err.message);
     }

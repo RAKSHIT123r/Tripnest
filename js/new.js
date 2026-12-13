@@ -25,7 +25,7 @@
         location, country, geometry,
         image: { url: await fileToDataUrl(file), filename: "listingimage" },
       });
-      Store.redirect("index.html", "success", "Listing added to Wanderlust.");
+      Store.redirect("index.html", "success", "Listing added to Tripnest.");
     } catch (err) {
       Store.redirect("new.html", "error", "Could not save listing (browser storage may be full).");
     }

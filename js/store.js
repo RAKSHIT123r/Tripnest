@@ -7,7 +7,7 @@ const Store = (() => {
 
   // First run: seed the database
   if (!localStorage.getItem(K.listings)) {
-    write(K.users, [{ id: "u_seed", username: "wanderlust", email: "hello@wanderlust.com", passHash: null }]);
+    write(K.users, [{ id: "u_seed", username: "tripnest", email: "hello@tripnest.com", passHash: null }]);
     write(K.reviews, []);
     write(K.listings, SEED_LISTINGS.map((l, i) => ({
       id: "seed-" + (i + 1), ...l, reviews: [], owner: "u_seed", geometry: null,

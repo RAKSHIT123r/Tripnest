@@ -1,4 +1,4 @@
-# WanderLust (static HTML / CSS / JS)
+# Tripnest (static HTML / CSS / JS)
 
 Open `index.html` in a browser (or serve the folder, e.g. `npx serve`).
 
