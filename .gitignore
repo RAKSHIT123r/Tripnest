@@ -1,0 +1,5 @@
+.env
+.env.*
+!.env.example
+js/mapbox-config.js
+node_modules/
